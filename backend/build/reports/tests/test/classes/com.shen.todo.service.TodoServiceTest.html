@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - TodoService Tests</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>TodoService Tests</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.shen.todo.service.html">com.shen.todo.service</a> &gt; TodoServiceTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">9</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.116s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a href="#">Tests</a>
+</li>
+<li>
+<a href="#">Standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Method name</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">Should create new todo</td>
+<td class="success">createTodo_ShouldReturnCreatedTodo()</td>
+<td class="success">0.101s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should delete todo when exists</td>
+<td class="success">deleteTodo_WhenExists_ShouldDeleteSuccessfully()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should return all todos</td>
+<td class="success">getAllTodos_ShouldReturnAllTodos()</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should return correct statistics</td>
+<td class="success">getStats_ShouldReturnCorrectStats()</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should return todo when ID exists</td>
+<td class="success">getTodoById_WhenExists_ShouldReturnTodo()</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should throw exception when todo not found</td>
+<td class="success">getTodoById_WhenNotExists_ShouldThrowException()</td>
+<td class="success">0.003s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should return todos filtered by completion status</td>
+<td class="success">getTodosByStatus_ShouldReturnFilteredTodos()</td>
+<td class="success">0.001s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should return todos matching keyword</td>
+<td class="success">searchTodos_ShouldReturnMatchingTodos()</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should update existing todo</td>
+<td class="success">updateTodo_WhenExists_ShouldReturnUpdatedTodo()</td>
+<td class="success">0.002s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>2025-11-05T01:47:13.650Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Creating new todo: New Todo
+2025-11-05T01:47:13.651Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Todo created with id: 1
+2025-11-05T01:47:13.657Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Fetching todo statistics
+2025-11-05T01:47:13.659Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Searching todos with keyword: Test
+2025-11-05T01:47:13.661Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Fetching todos with completed status: true
+2025-11-05T01:47:13.663Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Fetching todo with id: 999
+2025-11-05T01:47:13.665Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Fetching all todos
+2025-11-05T01:47:13.667Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Fetching todo with id: 1
+2025-11-05T01:47:13.669Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Deleting todo with id: 1
+2025-11-05T01:47:13.669Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Todo deleted successfully
+2025-11-05T01:47:13.671Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Updating todo with id: 1
+2025-11-05T01:47:13.671Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Todo updated successfully
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 8.13</a> at Nov 5, 2025, 1:47:13 AM</p>
+</div>
+</div>
+</body>
+</html>
