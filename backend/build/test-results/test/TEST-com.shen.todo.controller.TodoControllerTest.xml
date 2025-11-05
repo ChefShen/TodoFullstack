@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TodoController Tests" tests="10" skipped="0" failures="0" errors="0" timestamp="2025-11-05T01:47:13.325Z" hostname="cursor" time="0.223">
+  <properties/>
+  <testcase name="GET /api/todos/search should return matching todos" classname="com.shen.todo.controller.TodoControllerTest" time="0.115"/>
+  <testcase name="GET /api/todos/status should filter by completion status" classname="com.shen.todo.controller.TodoControllerTest" time="0.005"/>
+  <testcase name="POST /api/todos should return 400 when title is blank" classname="com.shen.todo.controller.TodoControllerTest" time="0.057"/>
+  <testcase name="PUT /api/todos/{id} should update todo" classname="com.shen.todo.controller.TodoControllerTest" time="0.008"/>
+  <testcase name="POST /api/todos should create new todo" classname="com.shen.todo.controller.TodoControllerTest" time="0.005"/>
+  <testcase name="GET /api/todos/{id} should return todo when exists" classname="com.shen.todo.controller.TodoControllerTest" time="0.003"/>
+  <testcase name="GET /api/todos/stats should return statistics" classname="com.shen.todo.controller.TodoControllerTest" time="0.006"/>
+  <testcase name="DELETE /api/todos/{id} should delete todo" classname="com.shen.todo.controller.TodoControllerTest" time="0.005"/>
+  <testcase name="GET /api/todos/{id} should return 404 when not found" classname="com.shen.todo.controller.TodoControllerTest" time="0.006"/>
+  <testcase name="GET /api/todos should return all todos" classname="com.shen.todo.controller.TodoControllerTest" time="0.005"/>
+  <system-out><![CDATA[
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.3)
+
+2025-11-05T01:47:13.038Z  INFO 2304 --- [todo] [    Test worker] c.s.todo.controller.TodoControllerTest   : Starting TodoControllerTest using Java 21.0.8 with PID 2304 (started by ubuntu in /workspace/backend)
+2025-11-05T01:47:13.038Z DEBUG 2304 --- [todo] [    Test worker] c.s.todo.controller.TodoControllerTest   : Running with Spring Boot v3.4.3, Spring v6.2.3
+2025-11-05T01:47:13.038Z  INFO 2304 --- [todo] [    Test worker] c.s.todo.controller.TodoControllerTest   : No active profile set, falling back to 1 default profile: "default"
+2025-11-05T01:47:13.319Z  INFO 2304 --- [todo] [    Test worker] c.s.todo.controller.TodoControllerTest   : Started TodoControllerTest in 0.287 seconds (process running for 3.139)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

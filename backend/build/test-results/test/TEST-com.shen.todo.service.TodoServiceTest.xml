@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TodoService Tests" tests="9" skipped="0" failures="0" errors="0" timestamp="2025-11-05T01:47:13.553Z" hostname="cursor" time="0.119">
+  <properties/>
+  <testcase name="Should create new todo" classname="com.shen.todo.service.TodoServiceTest" time="0.101"/>
+  <testcase name="Should return correct statistics" classname="com.shen.todo.service.TodoServiceTest" time="0.002"/>
+  <testcase name="Should return todos matching keyword" classname="com.shen.todo.service.TodoServiceTest" time="0.002"/>
+  <testcase name="Should return todos filtered by completion status" classname="com.shen.todo.service.TodoServiceTest" time="0.001"/>
+  <testcase name="Should throw exception when todo not found" classname="com.shen.todo.service.TodoServiceTest" time="0.003"/>
+  <testcase name="Should return all todos" classname="com.shen.todo.service.TodoServiceTest" time="0.002"/>
+  <testcase name="Should return todo when ID exists" classname="com.shen.todo.service.TodoServiceTest" time="0.002"/>
+  <testcase name="Should delete todo when exists" classname="com.shen.todo.service.TodoServiceTest" time="0.001"/>
+  <testcase name="Should update existing todo" classname="com.shen.todo.service.TodoServiceTest" time="0.002"/>
+  <system-out><![CDATA[2025-11-05T01:47:13.650Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Creating new todo: New Todo
+2025-11-05T01:47:13.651Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Todo created with id: 1
+2025-11-05T01:47:13.657Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Fetching todo statistics
+2025-11-05T01:47:13.659Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Searching todos with keyword: Test
+2025-11-05T01:47:13.661Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Fetching todos with completed status: true
+2025-11-05T01:47:13.663Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Fetching todo with id: 999
+2025-11-05T01:47:13.665Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Fetching all todos
+2025-11-05T01:47:13.667Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Fetching todo with id: 1
+2025-11-05T01:47:13.669Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Deleting todo with id: 1
+2025-11-05T01:47:13.669Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Todo deleted successfully
+2025-11-05T01:47:13.671Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Updating todo with id: 1
+2025-11-05T01:47:13.671Z  INFO 2304 --- [todo] [    Test worker] com.shen.todo.service.TodoService        : Todo updated successfully
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

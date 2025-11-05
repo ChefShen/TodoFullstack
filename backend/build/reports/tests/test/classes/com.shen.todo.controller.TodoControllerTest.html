@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - TodoController Tests</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>TodoController Tests</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.shen.todo.controller.html">com.shen.todo.controller</a> &gt; TodoControllerTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">10</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.215s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a href="#">Tests</a>
+</li>
+<li>
+<a href="#">Standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Method name</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">POST /api/todos should return 400 when title is blank</td>
+<td class="success">createTodo_WithBlankTitle_ShouldReturn400()</td>
+<td class="success">0.057s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">POST /api/todos should create new todo</td>
+<td class="success">createTodo_WithValidRequest_ShouldReturnCreatedTodo()</td>
+<td class="success">0.005s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">DELETE /api/todos/{id} should delete todo</td>
+<td class="success">deleteTodo_WhenExists_ShouldReturn204()</td>
+<td class="success">0.005s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /api/todos should return all todos</td>
+<td class="success">getAllTodos_ShouldReturnTodoList()</td>
+<td class="success">0.005s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /api/todos/stats should return statistics</td>
+<td class="success">getStats_ShouldReturnStatistics()</td>
+<td class="success">0.006s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /api/todos/{id} should return todo when exists</td>
+<td class="success">getTodoById_WhenExists_ShouldReturnTodo()</td>
+<td class="success">0.003s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /api/todos/{id} should return 404 when not found</td>
+<td class="success">getTodoById_WhenNotExists_ShouldReturn404()</td>
+<td class="success">0.006s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /api/todos/status should filter by completion status</td>
+<td class="success">getTodosByStatus_ShouldReturnFilteredTodos()</td>
+<td class="success">0.005s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /api/todos/search should return matching todos</td>
+<td class="success">searchTodos_ShouldReturnMatchingTodos()</td>
+<td class="success">0.115s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">PUT /api/todos/{id} should update todo</td>
+<td class="success">updateTodo_WithValidRequest_ShouldReturnUpdatedTodo()</td>
+<td class="success">0.008s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.3)
+
+2025-11-05T01:47:13.038Z  INFO 2304 --- [todo] [    Test worker] c.s.todo.controller.TodoControllerTest   : Starting TodoControllerTest using Java 21.0.8 with PID 2304 (started by ubuntu in /workspace/backend)
+2025-11-05T01:47:13.038Z DEBUG 2304 --- [todo] [    Test worker] c.s.todo.controller.TodoControllerTest   : Running with Spring Boot v3.4.3, Spring v6.2.3
+2025-11-05T01:47:13.038Z  INFO 2304 --- [todo] [    Test worker] c.s.todo.controller.TodoControllerTest   : No active profile set, falling back to 1 default profile: &quot;default&quot;
+2025-11-05T01:47:13.319Z  INFO 2304 --- [todo] [    Test worker] c.s.todo.controller.TodoControllerTest   : Started TodoControllerTest in 0.287 seconds (process running for 3.139)
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 8.13</a> at Nov 5, 2025, 1:47:13 AM</p>
+</div>
+</div>
+</body>
+</html>
